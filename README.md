@@ -6,8 +6,11 @@
 
 [![Open to work](https://img.shields.io/badge/open_to_work-remote-2ea44f?style=flat-square)](#lets-connect)
 [![Portfolio](https://img.shields.io/badge/portfolio-live-7C3AED?style=flat-square&logo=astro&logoColor=white)](https://frzz969.github.io/portofolio-faraz/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-faras--fadhil--firdaus-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/faras-fadhil-firdaus)
-[![Email](https://img.shields.io/badge/email-farasfirdaus564%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:farasfirdaus564@gmail.com)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white)
 
 </div>
 
@@ -25,6 +28,10 @@ Saya lulusan TJKT SMKN 1 Sukoharjo, terbuka untuk kerja remote entry-level, dan 
 | --- | --- | --- |
 | [**AI Detector Mahasiswa**](https://ai-detector-mahasiswa.vercel.app) | **Live demo** | Reads pasted or uploaded txt, md, pdf, and docx files, checks 10 language patterns, and shows a score, highlighted text, and a PDF report in Indonesian and English. An optional local model runs around 130MB. The FAQ says plainly that no detector is fully accurate, this is not a replacement for Turnitin, and text stays in the browser. |
 | [**DEXTRA**](https://dextra-office-agent.vercel.app) | **Interactive prototype** | Office operations demo with four agents for Finance, HR, Inventory, and Operations. I worked on the approve-then-execute flow, deterministic policy checks, and six control instruments so each action can be reviewed. Built with Next.js, React, Python, FastAPI, and MCP. It is a prototype you can click through, not an enterprise deployment. |
+| [**DEXTRA Office Agent**](https://github.com/frzz969/DEXTRA-OFFICE-AGENT) | **Prototype** | Office-focused monorepo cut of DEXTRA with HR, Finance, Inventory, and Operations agents, plus a governance layer for permissions, approval, policy, and audit. Next.js, TypeScript, FastAPI, pnpm, Turborepo. |
+| [**Faraz Flow Hub**](https://github.com/frzz969/faraz-flow-hub) | **Full-stack build** | Logistics and supply-chain operations platform covering shipments, warehouse, fleet, finance, analytics, and an admin console. TanStack Start and React, Express, MySQL, RBAC, bilingual English and Indonesian. |
+| [**PMR Wira SKANSA**](https://frzz969.github.io/pmr-wira-skansa/) | **Live** | Static selection-results portal for PMR Wira SMK Negeri 1 Sukoharjo. Astro with no backend; participant data comes from a JSON file, and the admin page is a local UI barrier, not server authentication. |
+| [**Sonez Bot**](https://github.com/frzz969/wa-ai-bot-b) | **Source** | Modular WhatsApp bot on Baileys: Gemini and Groq chat, media downloader, group moderation, public-API tools for papers, weather, and exchange rates, and local notes. |
 | [**AI & technical experiments**](https://frzz969.github.io/portofolio-faraz/) | **Ongoing** | Small self-directed experiments with AI tools, APIs, MCP, and agent workflows, documented as learning rather than paid work. |
 
 ## Currently exploring
