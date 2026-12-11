@@ -23,61 +23,29 @@ Sukoharjo, Central Java, Indonesia
 
 ## About
 
-I'm a fresh graduate in Computer Networking and Telecommunications (TJKT) from SMKN 1 Sukoharjo, Indonesia.
+Fresh graduate in **Computer Networking and Telecommunications (TJKT)** from SMKN 1 Sukoharjo, Indonesia (2026). I work across software development, AI-assisted workflows, IT support, and basic networking.
 
-My interests span software development, artificial intelligence, IT infrastructure, and cybersecurity. I like understanding how different technologies work together to solve practical problems.
+I have four months of hands-on internship experience at **Soerya Global Komputer** (hardware, OS/app setup, printer maintenance, basic network diagnosis). Outside of IT support, I build web applications, prototype AI agents, integrate APIs, and design small automation workflows.
 
-I have four months of hands-on internship experience at **Soerya Global Komputer**, working with computer hardware, software troubleshooting, operating system installation, printer maintenance, and basic network diagnosis.
+I use AI to move faster, but I keep ownership of the work that matters: problem framing, implementation decisions, integration, testing, and documentation.
 
-Beyond IT support, I build web applications, experiment with AI agents, integrate APIs, and explore automation workflows. I use AI-assisted development as a tool while taking responsibility for implementation decisions, integration, testing, and documentation.
-
-- **Currently building:** AI agents, web applications, and automation projects.
-- **Exploring:** AI engineering, Indonesian NLP, and cybersecurity fundamentals.
+- **Currently building:** [DEXTRA-OFFICE-AGENT](https://github.com/frzz969/DEXTRA-OFFICE-AGENT) (AI office-agent prototype) and [ai-detector-mahasiswa](https://github.com/frzz969/ai-detector-mahasiswa) (live AI-writing analysis for Indonesian text).
 - **Background:** IT support, computer networking, and technical troubleshooting.
-- **Open to:** Remote entry-level opportunities in technical support, software development, data operations, and AI evaluation.
+- **Open to (remote, entry-level):** technical support, software/web development, data operations, web research, AI evaluation.
 
 ---
 
 ## Areas of Interest
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Area | Focus |
+|:---|:---|
+| ![AI](https://img.shields.io/badge/AI_%26_Automation-34495E?style=flat-square) | AI agents, LLM integration, MCP, prompt/workflow design, task automation |
+| ![Dev](https://img.shields.io/badge/Software_Development-1F6FEB?style=flat-square) | Full-stack web apps, frontend and backend, REST APIs, practical product design |
+| ![IT](https://img.shields.io/badge/IT_Support-0F766E?style=flat-square) | Hardware/software troubleshooting, OS and app setup, user support, maintenance |
+| ![Net](https://img.shields.io/badge/Networking-293239?style=flat-square) | TCP/IP fundamentals, MikroTik configuration, network diagnosis, fiber optic basics |
+| ![Sec](https://img.shields.io/badge/Cybersecurity-7A2E2E?style=flat-square) | Network security fundamentals, system hardening, security awareness, hands-on labs |
 
-### AI & Automation
-AI agents, LLM integration, MCP, prompt engineering, workflow automation.
-
-</td>
-<td width="50%" valign="top">
-
-### Software Development
-Full-stack development, frontend and backend, REST APIs, application design.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### IT Support
-Hardware and software troubleshooting, system installation and maintenance, user support.
-
-</td>
-<td width="50%" valign="top">
-
-### Networking
-TCP/IP fundamentals, MikroTik, network diagnosis, fiber optic technology.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### Cybersecurity
-Network security fundamentals, system hardening, security awareness, learning through practical labs.
-
-</td>
-</tr>
-</table>
+<sub>These are active learning interests and hands-on practice areas, not claims of senior specialization.</sub>
 
 ---
 
@@ -132,6 +100,7 @@ Network security fundamentals, system hardening, security awareness, learning th
 ### DEXTRA Office Agent
 
 [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/frzz969/DEXTRA-OFFICE-AGENT)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-16856B?style=flat-square&logo=vercel&logoColor=white)](https://dextra-office-agent.vercel.app)
 
 Governed AI workforce prototype for office operations.
 
@@ -151,8 +120,7 @@ Governed AI workforce prototype for office operations.
 
 Web app for experimental AI-generated text analysis (Indonesian academic writing).
 
-- Analyzes 10 linguistic patterns and highlights results.
-- Supports document upload and downloadable PDF reports.
+- Analyzes 10 linguistic patterns and highlights results; supports document upload and PDF report.
 - Honest by design: a probability-style signal, not a verdict and not a Turnitin replacement. Text stays in the browser.
 
 **Stack:** JavaScript, Web, NLP
@@ -182,7 +150,7 @@ Full-stack logistics and supply-chain operations platform.
 [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/frzz969/pmr-wira-skansa)
 [![Live Website](https://img.shields.io/badge/Live-Website-16856B?style=flat-square&logo=githubpages&logoColor=white)](https://frzz969.github.io/pmr-wira-skansa/)
 
-Static information and recruitment portal for a school organization.
+Information and recruitment portal for a school organization.
 
 - Participant information, recruitment flow, and selection result portal.
 - Lightweight client-side admin interface with JSON-based data.
@@ -204,16 +172,16 @@ Static information and recruitment portal for a school organization.
 
 ## Professional Background
 
-**IT Support Intern, Soerya Global Komputer** (4 months, 2025)
-- Computer hardware assembly and troubleshooting.
-- Operating system and office software installation.
-- Printer maintenance and troubleshooting.
-- Basic network diagnosis.
-- Technical documentation and administrative records.
+### IT Support Intern, Soerya Global Komputer
+<sub>4 months (2025) / Sukoharjo, Central Java</sub>
 
-**Education**
+- Diagnosed and repaired computer, laptop, and printer hardware and software issues.
+- Installed operating systems and office applications; verified device readiness for users.
+- Performed basic network diagnosis (connectivity, IP, printer sharing) and escalated complex cases.
+- Documented troubleshooting steps and explained fixes in plain language to users.
 
-SMKN 1 Sukoharjo, Computer Networking and Telecommunications (TJKT), 2026.
+### Education
+**SMKN 1 Sukoharjo** / Computer Networking and Telecommunications (TJKT), 2026
 
 ---
 
@@ -235,11 +203,13 @@ SMKN 1 Sukoharjo, Computer Networking and Telecommunications (TJKT), 2026.
 
 ## How I Work
 
-- **AI-assisted, human-owned.** AI helps accelerate development; I review logic, handle edge cases, and validate the output.
-- **Practical problem-solving.** I focus on building useful solutions rather than technology for its own sake.
-- **Integration-minded.** I enjoy connecting APIs, applications, tools, and workflows.
-- **IT support mindset.** I value troubleshooting, systematic diagnosis, and clear documentation.
-- **Continuous learning.** I explore new technologies through hands-on experiments and self-directed projects.
+| Principle | What it means in practice |
+|:---|:---|
+| **AI-assisted, human-owned** | I use AI to speed up drafting and exploration, then I review logic, handle edge cases, and validate the result. |
+| **Practical problem-solving** | I start from the real need and prefer a small, working solution over a complex demo. |
+| **Integration-minded** | I like connecting APIs, apps, and workflows so the pieces actually work together. |
+| **IT support mindset** | I troubleshoot systematically, document what I find, and explain fixes clearly. |
+| **Continuous learning** | I learn by building, testing, and iterating on real projects. |
 
 ---
 
@@ -259,7 +229,7 @@ SMKN 1 Sukoharjo, Computer Networking and Telecommunications (TJKT), 2026.
 
 ## Let's Connect
 
-Interested in building, learning, and working on practical technology projects.
+Open to remote entry-level opportunities and practical collaborations.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-243B53?style=for-the-badge&logo=vercel&logoColor=white)](https://frzz969.github.io/portofolio-faraz/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faras-fadhil-firdaus-1a4777425)
