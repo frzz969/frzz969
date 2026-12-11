@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="FARAZZ GITU AJA" />
+<img src="./banner.svg?v=2" width="100%" alt="FARAZZ GITU AJA" />
 
 <br/>
 
