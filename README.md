@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b22,100:0d1117&height=3&section=header" width="100%" alt="" />
+
 ```text
 ███████╗  █████╗ ██████╗  █████╗ ███████╗███████╗
 ██╔════╝ ██╔══██╗██╔══██╗██╔══██╗╚══███╔╝╚══███╔╝
@@ -7,7 +9,7 @@
 ██╔══╝   ██╔══██║██╔══██╗██╔══██║ ███╔╝   ███╔╝  
 ██║      ██║  ██║██║  ██║██║  ██║███████╗███████╗
 ╚═╝      ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝
-                 G I T U   A J A
+                    G I T U   A J A
 ```
 
 **AI & Automation / Software Development / IT Support**
@@ -33,6 +35,8 @@ Building practical technology solutions through code, infrastructure, and AI.
 ![Networking](https://img.shields.io/badge/Networking-0369A1?style=flat-square)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-B91C1C?style=flat-square)
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b22,100:0d1117&height=2&section=footer" width="100%" alt="" />
+
 </div>
 
 ---
@@ -45,7 +49,7 @@ I have four months of hands-on internship experience at **Soerya Global Komputer
 
 I use AI to move faster, but I keep ownership of the work that matters: problem framing, implementation decisions, integration, testing, and documentation.
 
-- **Currently building:** [DEXTRA-OFFICE-AGENT](https://github.com/frzz969/DEXTRA-OFFICE-AGENT) (AI office-agent prototype) and [ai-detector-mahasiswa](https://github.com/frzz969/ai-detector-mahasiswa) (live AI-writing analysis for Indonesian text).
+- **Currently building:** DEXTRA-OFFICE-AGENT (AI office-agent prototype) and ai-detector-mahasiswa (live AI-writing analysis for Indonesian text).
 - **Background:** IT support, computer networking, and technical troubleshooting.
 - **Open to (remote, entry-level):** technical support, software/web development, data operations, web research, AI evaluation.
 
