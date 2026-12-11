@@ -39,11 +39,11 @@ I use AI to move faster, but I keep ownership of the work that matters: problem 
 
 | Area | Focus |
 |:---|:---|
-| ![AI](https://img.shields.io/badge/AI_%26_Automation-34495E?style=flat-square) | AI agents, LLM integration, MCP, prompt/workflow design, task automation |
+| ![AI](https://img.shields.io/badge/AI_%26_Automation-6D28D9?style=flat-square) | AI agents, LLM integration, MCP, prompt/workflow design, task automation |
 | ![Dev](https://img.shields.io/badge/Software_Development-1F6FEB?style=flat-square) | Full-stack web apps, frontend and backend, REST APIs, practical product design |
 | ![IT](https://img.shields.io/badge/IT_Support-0F766E?style=flat-square) | Hardware/software troubleshooting, OS and app setup, user support, maintenance |
-| ![Net](https://img.shields.io/badge/Networking-293239?style=flat-square) | TCP/IP fundamentals, MikroTik configuration, network diagnosis, fiber optic basics |
-| ![Sec](https://img.shields.io/badge/Cybersecurity-7A2E2E?style=flat-square) | Network security fundamentals, system hardening, security awareness, hands-on labs |
+| ![Net](https://img.shields.io/badge/Networking-0369A1?style=flat-square) | TCP/IP fundamentals, MikroTik configuration, network diagnosis, fiber optic basics |
+| ![Sec](https://img.shields.io/badge/Cybersecurity-B91C1C?style=flat-square) | Network security fundamentals, system hardening, security awareness, hands-on labs |
 
 <sub>These are active learning interests and hands-on practice areas, not claims of senior specialization.</sub>
 
