@@ -12,41 +12,46 @@ AI-assisted Developer / IT Support / TJKT Graduate (SMKN 1 Sukoharjo, Indonesia)
 
 I'm a fresh graduate from Indonesia (TJKT) focused on building practical software at the intersection of IT support, web development, and AI-assisted workflows.
 
-I use AI to move faster, but I keep ownership of the parts that matter: problem framing, implementation, integration, testing, and documentation. My preference is simple: ship small tools that solve a real problem, then make them clear enough for other people to run and maintain.
+I use AI to move faster, but I keep ownership of the parts that matter: problem framing, implementation, integration, testing, and documentation. I prefer shipping small tools that solve a real problem, then making them clear enough for other people to run and maintain.
 
-- **Current focus:** building [DEXTRA-OFFICE-AGENT](https://github.com/frzz969/DEXTRA-OFFICE-AGENT) (an AI office-agent prototype) and [ai-detector-mahasiswa](https://github.com/frzz969/ai-detector-mahasiswa) (a live AI-writing detector for Indonesian student text).
-- **Strengths:** troubleshooting mindset (IT support), end-to-end web delivery, and practical AI/LLM integration.
+- **Current focus:** [DEXTRA-OFFICE-AGENT](https://github.com/frzz969/DEXTRA-OFFICE-AGENT) (AI office-agent prototype) and [ai-detector-mahasiswa](https://github.com/frzz969/ai-detector-mahasiswa) (live AI-writing detector for Indonesian student text).
+- **Strengths:** troubleshooting mindset (IT support), end-to-end web delivery, practical AI/LLM integration.
 - **Open to (remote, entry-level):** technical support, web development, data operations, web research, AI evaluation.
 
 ## Featured Projects
 
-### [DEXTRA-OFFICE-AGENT](https://github.com/frzz969/DEXTRA-OFFICE-AGENT)
+### 1. [DEXTRA-OFFICE-AGENT](https://github.com/frzz969/DEXTRA-OFFICE-AGENT)
 AI office-agent prototype for operational workflows.  
-**What it shows:** agent behavior design, workflow automation, and structured AI-assisted execution with a focus on controllable actions.  
 **Stack:** Python · **Demo:** [dextra-office-agent.vercel.app](https://dextra-office-agent.vercel.app)
+- Designed around 4 agent roles (Finance, HR, Inventory, Operations) with a deterministic policy/validation layer.
+- Uses an approve-then-execute flow so actions stay controllable instead of running blindly.
+- Built as a transparent prototype: focuses on workflow structure and agent behavior I can explain and extend.
 
-### [ai-detector-mahasiswa](https://github.com/frzz969/ai-detector-mahasiswa)
-Live web app that analyzes Indonesian academic writing using pattern-based checks (not a verdict, not a Turnitin replacement).  
-**What it shows:** shipping a real, usable AI/NLP-adjacent product with clear limitations and privacy-minded UX (text stays in the browser).  
+### 2. [ai-detector-mahasiswa](https://github.com/frzz969/ai-detector-mahasiswa)
+Live web app that analyzes Indonesian academic writing with pattern-based checks.  
 **Stack:** JavaScript · **Live:** [ai-detector-mahasiswa.vercel.app](https://ai-detector-mahasiswa.vercel.app)
+- Checks 10 writing-pattern signals and highlights results; optional local model (~130 MB).
+- Honest by design: shows a probability-style result, not a verdict, and not a Turnitin replacement.
+- Privacy-minded: analysis runs in the browser (text stays on the user's device).
 
-### [faraz-flow-hub](https://github.com/frzz969/faraz-flow-hub)
+### 3. [faraz-flow-hub](https://github.com/frzz969/faraz-flow-hub)
 Full-stack application for day-to-day operational workflows.  
-**What it shows:** end-to-end product work, from data flow to usable interface.  
 **Stack:** TypeScript
+- Built end-to-end (data flow to usable interface) to support real operational tasks.
+- Focused on practical product features over demo-only screens.
 
-### [pmr-wira-skansa](https://github.com/frzz969/pmr-wira-skansa)
+### 4. [pmr-wira-skansa](https://github.com/frzz969/pmr-wira-skansa)
 Web information system built for a real organization (PMR Wira).  
-**What it shows:** building for actual users and organizational needs, not just demos.  
 **Stack:** TypeScript
+- Made for actual organizational use (information and activity needs), not a class-only demo.
+- Prioritized simple, clear flows so non-technical members can use it.
 
 <details>
 <summary>Other public projects</summary>
 
-- [portofolio-faraz](https://github.com/frzz969/portofolio-faraz) — personal portfolio (Astro)
-- [trend-tiktok](https://github.com/frzz969/trend-tiktok) — camera/reaction experiment (Python)
-- [wa-ai-bot-b](https://github.com/frzz969/wa-ai-bot-b) — WhatsApp AI bot experiment (JavaScript)
-- [frzz969](https://github.com/frzz969/frzz969) — this profile repository
+- [portofolio-faraz](https://github.com/frzz969/portofolio-faraz): personal portfolio (Astro)
+- [trend-tiktok](https://github.com/frzz969/trend-tiktok): camera/reaction experiment (Python)
+- [wa-ai-bot-b](https://github.com/frzz969/wa-ai-bot-b): WhatsApp AI bot experiment (JavaScript)
 
 </details>
 
@@ -62,17 +67,17 @@ Web information system built for a real organization (PMR Wira).
 
 ## How I Work
 
-1. **Understand the problem first.** I confirm the real need before adding tools or complexity.
-2. **Build small, then verify.** I prefer a working slice, checked against the actual case, over a big untested draft.
+1. **Understand the problem first.** Confirm the real need before adding tools or complexity.
+2. **Build small, then verify.** Ship a working slice and check it against the actual case.
 3. **Own the output.** AI helps me draft and explore; I review logic, handle edge cases, and test behavior.
 4. **Leave it maintainable.** Clear README, reproducible steps, and honest notes about limits.
 
 ## Certifications
 
-- **MTCNA (MikroTik Certified Network Associate)** — MikroTik, 2025
-- **Junior Jointer Kabel Fiber Optik** — BNSP, 2026
-- **Practical Office Advance (POA)** — BPVP Surakarta, 2026 (BNSP certificate in issuance process)
-- **IT Support Intern** — Soerya Global Komputer, 2025 (4 months)
+- **MTCNA (MikroTik Certified Network Associate)**, MikroTik, 2025
+- **Junior Jointer Kabel Fiber Optik**, BNSP, 2026
+- **Practical Office Advance (POA)**, BPVP Surakarta, 2026 (BNSP certificate in issuance process)
+- **IT Support Intern**, Soerya Global Komputer, 2025 (4 months)
 
 ## Activity
 
