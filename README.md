@@ -1,6 +1,14 @@
 <div align="center">
 
-# Faras Fadhil Firdaus
+```text
+███████╗  █████╗ ██████╗  █████╗ ███████╗███████╗
+██╔════╝ ██╔══██╗██╔══██╗██╔══██╗╚══███╔╝╚══███╔╝
+█████╗   ███████║██████╔╝███████║  ███╔╝   ███╔╝ 
+██╔══╝   ██╔══██║██╔══██╗██╔══██║ ███╔╝   ███╔╝  
+██║      ██║  ██║██║  ██║██║  ██║███████╗███████╗
+╚═╝      ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝
+                 G I T U   A J A
+```
 
 **AI & Automation / Software Development / IT Support**
 
@@ -8,7 +16,7 @@ Networking / Cybersecurity
 
 Building practical technology solutions through code, infrastructure, and AI.
 
-Sukoharjo, Central Java, Indonesia
+<sub>Sukoharjo, Central Java, Indonesia</sub>
 
 <br/>
 
@@ -16,6 +24,14 @@ Sukoharjo, Central Java, Indonesia
 [![GitHub](https://img.shields.io/badge/GitHub-frzz969-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/frzz969)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faras-fadhil-firdaus-1a4777425)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:farasfirdaus564@gmail.com)
+
+<br/>
+
+![AI & Automation](https://img.shields.io/badge/AI_%26_Automation-6D28D9?style=flat-square)
+![Software Development](https://img.shields.io/badge/Software_Development-1F6FEB?style=flat-square)
+![IT Support](https://img.shields.io/badge/IT_Support-0F766E?style=flat-square)
+![Networking](https://img.shields.io/badge/Networking-0369A1?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-B91C1C?style=flat-square)
 
 </div>
 
