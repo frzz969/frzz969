@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b22,100:0d1117&height=3&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,30:1f6f3a,50:39D353,70:1f6f3a,100:0d1117&height=3&section=header" width="100%" alt="" />
 
 ```text
 ███████╗  █████╗ ██████╗  █████╗ ███████╗███████╗
@@ -9,7 +9,7 @@
 ██╔══╝   ██╔══██║██╔══██╗██╔══██║ ███╔╝   ███╔╝  
 ██║      ██║  ██║██║  ██║██║  ██║███████╗███████╗
 ╚═╝      ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝
-                    G I T U   A J A
+                 G I T U   A J A
 ```
 
 **AI & Automation / Software Development / IT Support**
@@ -35,7 +35,7 @@ Building practical technology solutions through code, infrastructure, and AI.
 ![Networking](https://img.shields.io/badge/Networking-0369A1?style=flat-square)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-B91C1C?style=flat-square)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b22,100:0d1117&height=2&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,30:1f6f3a,50:39D353,70:1f6f3a,100:0d1117&height=3&section=footer" width="100%" alt="" />
 
 </div>
 
