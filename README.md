@@ -211,16 +211,6 @@ Information and recruitment portal for a school organization.
 
 ---
 
-## How I Work
-
-| Principle | What it means in practice |
-|:---|:---|
-| **AI-assisted, human-owned** | I use AI to speed up drafting and exploration, then I review logic, handle edge cases, and validate the result. |
-| **Practical problem-solving** | I start from the real need and prefer a small, working solution over a complex demo. |
-| **Integration-minded** | I like connecting APIs, apps, and workflows so the pieces actually work together. |
-| **IT support mindset** | I troubleshoot systematically, document what I find, and explain fixes clearly. |
-| **Continuous learning** | I learn by building, testing, and iterating on real projects. |
-
 ---
 
 ## GitHub Activity
