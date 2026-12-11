@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="FARAZZ GITU AJA terminal banner">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .frame { fill: none; stroke: #39D353; stroke-width: 2; opacity: 0.7; }
+      .art {
+        font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+        font-size: 22px;
+        fill: #39D353;
+        white-space: pre;
+      }
+      .sub {
+        font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+        font-size: 20px;
+        fill: #9be9a8;
+        letter-spacing: 10px;
+        white-space: pre;
+      }
+      .dim { fill: #238636; opacity: 0.35; }
+    </style>
+    <pattern id="grid" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#39D353" stroke-width="0.5" opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" class="bg"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+
+  <!-- subtle scanlines -->
+  <g fill="#39D353" opacity="0.025">
+    <rect x="0" y="0" width="1200" height="2"/><rect x="0" y="6" width="1200" height="2"/><rect x="0" y="12" width="1200" height="2"/>
+    <rect x="0" y="18" width="1200" height="2"/><rect x="0" y="24" width="1200" height="2"/><rect x="0" y="30" width="1200" height="2"/>
+    <rect x="0" y="36" width="1200" height="2"/><rect x="0" y="42" width="1200" height="2"/><rect x="0" y="48" width="1200" height="2"/>
+    <rect x="0" y="54" width="1200" height="2"/><rect x="0" y="60" width="1200" height="2"/><rect x="0" y="66" width="1200" height="2"/>
+    <rect x="0" y="72" width="1200" height="2"/><rect x="0" y="78" width="1200" height="2"/><rect x="0" y="84" width="1200" height="2"/>
+    <rect x="0" y="90" width="1200" height="2"/><rect x="0" y="96" width="1200" height="2"/><rect x="0" y="102" width="1200" height="2"/>
+    <rect x="0" y="108" width="1200" height="2"/><rect x="0" y="114" width="1200" height="2"/><rect x="0" y="120" width="1200" height="2"/>
+    <rect x="0" y="126" width="1200" height="2"/><rect x="0" y="132" width="1200" height="2"/><rect x="0" y="138" width="1200" height="2"/>
+    <rect x="0" y="144" width="1200" height="2"/><rect x="0" y="150" width="1200" height="2"/><rect x="0" y="156" width="1200" height="2"/>
+    <rect x="0" y="162" width="1200" height="2"/><rect x="0" y="168" width="1200" height="2"/><rect x="0" y="174" width="1200" height="2"/>
+    <rect x="0" y="180" width="1200" height="2"/><rect x="0" y="186" width="1200" height="2"/><rect x="0" y="192" width="1200" height="2"/>
+    <rect x="0" y="198" width="1200" height="2"/><rect x="0" y="204" width="1200" height="2"/><rect x="0" y="210" width="1200" height="2"/>
+    <rect x="0" y="216" width="1200" height="2"/><rect x="0" y="222" width="1200" height="2"/><rect x="0" y="228" width="1200" height="2"/>
+    <rect x="0" y="234" width="1200" height="2"/><rect x="0" y="240" width="1200" height="2"/><rect x="0" y="246" width="1200" height="2"/>
+    <rect x="0" y="252" width="1200" height="2"/><rect x="0" y="258" width="1200" height="2"/><rect x="0" y="264" width="1200" height="2"/>
+    <rect x="0" y="270" width="1200" height="2"/><rect x="0" y="276" width="1200" height="2"/><rect x="0" y="282" width="1200" height="2"/>
+    <rect x="0" y="288" width="1200" height="2"/><rect x="0" y="294" width="1200" height="2"/>
+  </g>
+
+  <!-- frame -->
+  <rect x="18" y="18" width="1164" height="264" rx="6" class="frame"/>
+  <rect x="24" y="24" width="1152" height="252" rx="4" fill="none" stroke="#39D353" stroke-width="1" opacity="0.25"/>
+
+  <!-- corner accents -->
+  <g stroke="#39D353" stroke-width="2" fill="none" opacity="0.9">
+    <path d="M18 50 L18 18 L50 18"/><path d="M1150 18 L1182 18 L1182 50"/>
+    <path d="M18 250 L18 282 L50 282"/><path d="M1150 282 L1182 282 L1182 250"/>
+  </g>
+
+  <!-- terminal dots -->
+  <g>
+    <circle cx="46" cy="38" r="5" fill="#ff5f57"/>
+    <circle cx="64" cy="38" r="5" fill="#febc2e"/>
+    <circle cx="82" cy="38" r="5" fill="#28c840"/>
+    <text x="110" y="43" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#8b949e">faraz@github:~</text>
+  </g>
+
+  <!-- ASCII art centered -->
+  <text x="600" y="92" text-anchor="middle" class="art">███████╗  █████╗ ██████╗  █████╗ ███████╗███████╗</text>
+  <text x="600" y="118" text-anchor="middle" class="art">██╔════╝ ██╔══██╗██╔══██╗██╔══██╗╚══███╔╝╚══███╔╝</text>
+  <text x="600" y="144" text-anchor="middle" class="art">█████╗   ███████║██████╔╝███████║  ███╔╝   ███╔╝ </text>
+  <text x="600" y="170" text-anchor="middle" class="art">██╔══╝   ██╔══██║██╔══██╗██╔══██║ ███╔╝   ███╔╝  </text>
+  <text x="600" y="196" text-anchor="middle" class="art">██║      ██║  ██║██║  ██║██║  ██║███████╗███████╗</text>
+  <text x="600" y="222" text-anchor="middle" class="art">╚═╝      ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝</text>
+
+  <!-- subtitle centered -->
+  <text x="600" y="262" text-anchor="middle" class="sub">GITU  AJA</text>
+
+  <!-- bottom prompt -->
+  <text x="46" y="272" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#39D353" opacity="0.55">&gt;_</text>
+</svg>
